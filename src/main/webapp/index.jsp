@@ -6,7 +6,7 @@
  </head>
 
  <body>
-   <h1>Sasmira University</h1></br>
+   <h1>top University</h1></br>
    <p1><U><B>Admission Form:-</B></U></p1></br></br>
      <form>
          <label>Color:</label>
